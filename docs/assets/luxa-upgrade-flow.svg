@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">CONSTELLATIONS UPGRADE FLOW</title><desc id="desc">Scheduled software upgrade and module migrations</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#090B10"/><stop offset="1" stop-color="#171B22"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E4B83F"/><stop offset="1" stop-color="#FFF0A8"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#DDB644"/></marker>
+</defs>
+<rect width="1200" height="720" rx="28" fill="url(#bg)"/>
+<path d="M48 112 H1152" stroke="#3A414B" stroke-width="2"/>
+<text x="64" y="65" fill="#F4C84A" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4">LUXA NETWORK  /  TECHNICAL SERIES</text>
+<text x="64" y="98" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="32" font-weight="700">CONSTELLATIONS UPGRADE FLOW</text>
+<text x="64" y="675" fill="#AAB2BE" font-family="Inter,Arial,sans-serif" font-size="15">luxa-1  •  CONSTELLATIONS v2.0.0  •  Scheduled software upgrade and module migrations</text>
+
+<path d="M320 295 L475 295" stroke="#DDB644" stroke-width="3" fill="none" marker-end="url(#arrow)" opacity=".9"/>
+<path d="M725 295 L880 295" stroke="#DDB644" stroke-width="3" fill="none" marker-end="url(#arrow)" opacity=".9"/>
+<path d="M1005 360 L600 465" stroke="#DDB644" stroke-width="3" fill="none" marker-end="url(#arrow)" opacity=".9"/>
+<path d="M725 530 L880 530" stroke="#DDB644" stroke-width="3" fill="none" marker-end="url(#arrow)" opacity=".9"/>
+<g>
+<rect x="70" y="230" width="250" height="130" rx="18" fill="#111720" stroke="#DDB644" stroke-width="2"/>
+<rect x="72" y="232" width="246" height="7" rx="3" fill="url(#gold)"/>
+<text x="195.0" y="278" fill="#F4C84A" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700">GOVERNANCE</text>
+<text x="195.0" y="312" fill="#E5E9EF" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15">Approved plan</text>
+</g>
+<g>
+<rect x="475" y="230" width="250" height="130" rx="18" fill="#111720" stroke="#DDB644" stroke-width="2"/>
+<rect x="477" y="232" width="246" height="7" rx="3" fill="url(#gold)"/>
+<text x="600.0" y="278" fill="#F4C84A" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700">UPGRADE KEEPER</text>
+<text x="600.0" y="312" fill="#E5E9EF" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15">Height • Plan name</text>
+</g>
+<g>
+<rect x="880" y="230" width="250" height="130" rx="18" fill="#111720" stroke="#DDB644" stroke-width="2"/>
+<rect x="882" y="232" width="246" height="7" rx="3" fill="url(#gold)"/>
+<text x="1005.0" y="278" fill="#F4C84A" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700">HANDLER</text>
+<text x="1005.0" y="312" fill="#E5E9EF" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15">v2.0.0</text>
+</g>
+<g>
+<rect x="475" y="465" width="250" height="130" rx="18" fill="#111720" stroke="#DDB644" stroke-width="2"/>
+<rect x="477" y="467" width="246" height="7" rx="3" fill="url(#gold)"/>
+<text x="600.0" y="513" fill="#F4C84A" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700">MIGRATIONS</text>
+<text x="600.0" y="547" fill="#E5E9EF" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15">Module version map</text>
+</g>
+<g>
+<rect x="880" y="465" width="250" height="130" rx="18" fill="#111720" stroke="#DDB644" stroke-width="2"/>
+<rect x="882" y="467" width="246" height="7" rx="3" fill="url(#gold)"/>
+<text x="1005.0" y="513" fill="#F4C84A" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700">VALIDATION</text>
+<text x="1005.0" y="547" fill="#E5E9EF" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15">Post-upgrade checks</text>
+</g>
+</svg>

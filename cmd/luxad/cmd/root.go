@@ -1,6 +1,7 @@
 package cmd
 
 import (
+	"fmt"
 	"os"
 	"strings"
 
@@ -52,6 +53,12 @@ func NewRootCmd() *cobra.Command {
 		Short:         "Start luxa node",
 		SilenceErrors: true,
 		PersistentPreRunE: func(cmd *cobra.Command, _ []string) error {
+			// Show the LUXA identity only when the node is actually starting.
+			// Query, tx, keys, and help commands remain clean and script-friendly.
+			if cmd.Name() == "start" {
+				fmt.Fprint(cmd.OutOrStdout(), luxaStartupBanner)
+			}
+
 			// set the default command outputs
 			cmd.SetOut(cmd.OutOrStdout())
 			cmd.SetErr(cmd.ErrOrStderr())
@@ -106,6 +113,14 @@ func NewRootCmd() *cobra.Command {
 
 	return rootCmd
 }
+
+const luxaStartupBanner = "\n" +
+	"\033[38;5;45m  _      _   _  X  \033[0m\033[38;5;51m  LUXA NETWORK\033[0m\n" +
+	"\033[38;5;45m | |    | | | |/ /\033[0m\033[38;5;51m  CONSTELLATIONS\033[0m\n" +
+	"\033[38;5;45m | |    | | | ' / \033[0m\033[38;5;255m  SOVEREIGN COSMOS SDK L1\033[0m\n" +
+	"\033[38;5;45m | |___ | |_| . |\033[0m\033[38;5;255m  Chain: luxa-1\033[0m\n" +
+	"\033[38;5;45m |_____|  ___ |_|\033[0m\033[38;5;255m  Release: v2.0.0\033[0m\n" +
+	"\033[38;5;45m       *\033[0m\033[38;5;245m  Build. Connect. Grow.\033[0m\n\n"
 
 func overwriteFlagDefaults(c *cobra.Command, defaults map[string]string) {
 	set := func(s *pflag.FlagSet, key, val string) {

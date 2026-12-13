@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">LUXA APPLICATION ARCHITECTURE</title><desc id="desc">Application modules and core services</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#090B10"/><stop offset="1" stop-color="#171B22"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E4B83F"/><stop offset="1" stop-color="#FFF0A8"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#DDB644"/></marker>
+</defs>
+<rect width="1200" height="720" rx="28" fill="url(#bg)"/>
+<path d="M48 112 H1152" stroke="#3A414B" stroke-width="2"/>
+<text x="64" y="65" fill="#F4C84A" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4">LUXA NETWORK  /  TECHNICAL SERIES</text>
+<text x="64" y="98" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="32" font-weight="700">LUXA APPLICATION ARCHITECTURE</text>
+<text x="64" y="675" fill="#AAB2BE" font-family="Inter,Arial,sans-serif" font-size="15">luxa-1  •  CONSTELLATIONS v2.0.0  •  Application modules and core services</text>
+
+<path d="M370 255 L450 255" stroke="#DDB644" stroke-width="3" fill="none" marker-end="url(#arrow)" opacity=".9"/>
+<path d="M750 255 L830 255" stroke="#DDB644" stroke-width="3" fill="none" marker-end="url(#arrow)" opacity=".9"/>
+<path d="M600 320 L220 420" stroke="#DDB644" stroke-width="3" fill="none" marker-end="url(#arrow)" opacity=".9"/>
+<path d="M600 320 L600 420" stroke="#DDB644" stroke-width="3" fill="none" marker-end="url(#arrow)" opacity=".9"/>
+<path d="M980 320 L980 420" stroke="#DDB644" stroke-width="3" fill="none" marker-end="url(#arrow)" opacity=".9"/>
+<g>
+<rect x="70" y="190" width="300" height="130" rx="18" fill="#111720" stroke="#DDB644" stroke-width="2"/>
+<rect x="72" y="192" width="296" height="7" rx="3" fill="url(#gold)"/>
+<text x="220.0" y="238" fill="#F4C84A" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700">CLIENT / CLI</text>
+<text x="220.0" y="272" fill="#E5E9EF" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15">Transactions • Queries • RPC</text>
+</g>
+<g>
+<rect x="450" y="190" width="300" height="130" rx="18" fill="#111720" stroke="#DDB644" stroke-width="2"/>
+<rect x="452" y="192" width="296" height="7" rx="3" fill="url(#gold)"/>
+<text x="600.0" y="238" fill="#F4C84A" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700">COSMOS SDK</text>
+<text x="600.0" y="272" fill="#E5E9EF" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15">Runtime • Module Manager</text>
+</g>
+<g>
+<rect x="830" y="190" width="300" height="130" rx="18" fill="#111720" stroke="#DDB644" stroke-width="2"/>
+<rect x="832" y="192" width="296" height="7" rx="3" fill="url(#gold)"/>
+<text x="980.0" y="238" fill="#F4C84A" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700">COMETBFT</text>
+<text x="980.0" y="272" fill="#E5E9EF" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15">Consensus • Block execution</text>
+</g>
+<g>
+<rect x="70" y="420" width="300" height="130" rx="18" fill="#111720" stroke="#DDB644" stroke-width="2"/>
+<rect x="72" y="422" width="296" height="7" rx="3" fill="url(#gold)"/>
+<text x="220.0" y="468" fill="#F4C84A" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700">WASM MODULE</text>
+<text x="220.0" y="502" fill="#E5E9EF" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15">Contracts • VM • Queries</text>
+</g>
+<g>
+<rect x="450" y="420" width="300" height="130" rx="18" fill="#111720" stroke="#DDB644" stroke-width="2"/>
+<rect x="452" y="422" width="296" height="7" rx="3" fill="url(#gold)"/>
+<text x="600.0" y="468" fill="#F4C84A" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700">IBC-GO v8</text>
+<text x="600.0" y="502" fill="#E5E9EF" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15">Clients • Connections • ICS-20</text>
+</g>
+<g>
+<rect x="830" y="420" width="300" height="130" rx="18" fill="#111720" stroke="#DDB644" stroke-width="2"/>
+<rect x="832" y="422" width="296" height="7" rx="3" fill="url(#gold)"/>
+<text x="980.0" y="468" fill="#F4C84A" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700">LUXA STATE</text>
+<text x="980.0" y="502" fill="#E5E9EF" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15">KV stores • Accounts • Staking</text>
+</g>
+</svg>

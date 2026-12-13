@@ -1,6 +1,7 @@
 package app
 
 import (
+	"fmt"
 	"path/filepath"
 
 	"cosmossdk.io/core/appmodule"
@@ -21,33 +22,31 @@ import (
 	wasmtypes "github.com/CosmWasm/wasmd/x/wasm/types"
 )
 
+// registerWasmModules wires the CosmWasm runtime into the LUXA application.
+// Keep this wiring aligned with the wasmd version pinned in go.mod.
 func (app *App) registerWasmModules(appOpts servertypes.AppOptions) error {
-	// 1. Registra lo StoreKey dedicato per CosmWasm nel KVStore
 	if err := app.RegisterStores(
 		storetypes.NewKVStoreKey(wasmtypes.StoreKey),
 	); err != nil {
 		return err
 	}
 
-	// 2. Crea lo ScopedKeeper per gestire le capability WASM
 	scopedWasmKeeper := app.CapabilityKeeper.ScopeToModule(wasmtypes.ModuleName)
 	app.ScopedWasmKeeper = scopedWasmKeeper
 
-	// 3. Estrai homeDir e configurazioni
 	homeDir := cast.ToString(appOpts.Get(flags.FlagHome))
 	if homeDir == "" {
 		homeDir = DefaultNodeHome
 	}
 
 	wasmDir := filepath.Join(homeDir, "wasm")
-	wasmConfig, err := wasm.ReadWasmConfig(appOpts)
+	nodeConfig, err := wasm.ReadNodeConfig(appOpts)
 	if err != nil {
-		return err
+		return fmt.Errorf("luxa: read CosmWasm node configuration: %w", err)
 	}
 
-	// 4. Inizializza il WasmKeeper
+	// Governance remains the authority for privileged CosmWasm operations.
 	authority := authtypes.NewModuleAddress(govtypes.ModuleName).String()
-	availableCapabilities := "iterator,staking,stargate,cosmwasm_1_1,cosmwasm_1_2,cosmwasm_1_3,cosmwasm_1_4"
 
 	app.WasmKeeper = wasmkeeper.NewKeeper(
 		app.appCodec,
@@ -64,12 +63,14 @@ func (app *App) registerWasmModules(appOpts servertypes.AppOptions) error {
 		app.MsgServiceRouter(),
 		app.GRPCQueryRouter(),
 		wasmDir,
-		wasmConfig,
-		availableCapabilities,
+		nodeConfig,
+		// Use wasmd's defaults; runtime behavior is governed by the pinned
+		// wasmd/wasmvm dependencies and chain configuration.
+		wasmtypes.VMConfig{},
+		wasmkeeper.BuiltInCapabilities(),
 		authority,
 	)
 
-	// 5. Registra il modulo in ModuleManager
 	if err := app.RegisterModules(
 		wasm.NewAppModule(
 			app.appCodec,
@@ -87,7 +88,8 @@ func (app *App) registerWasmModules(appOpts servertypes.AppOptions) error {
 	return nil
 }
 
-// RegisterWASM registra il modulo CosmWasm per il client e l'interfaccia CLI
+// RegisterWASM registers the CosmWasm module interfaces for client and CLI use.
+// This is interface registration only; runtime keeper wiring happens above.
 func RegisterWASM(registry cdctypes.InterfaceRegistry) map[string]appmodule.AppModule {
 	modules := map[string]appmodule.AppModule{
 		wasmtypes.ModuleName: wasm.AppModule{},

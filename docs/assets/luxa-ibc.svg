@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">IBC CONNECTIVITY</title><desc id="desc">Cross-chain packet flow through IBC transfer</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#090B10"/><stop offset="1" stop-color="#171B22"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E4B83F"/><stop offset="1" stop-color="#FFF0A8"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#DDB644"/></marker>
+</defs>
+<rect width="1200" height="720" rx="28" fill="url(#bg)"/>
+<path d="M48 112 H1152" stroke="#3A414B" stroke-width="2"/>
+<text x="64" y="65" fill="#F4C84A" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4">LUXA NETWORK  /  TECHNICAL SERIES</text>
+<text x="64" y="98" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="32" font-weight="700">IBC CONNECTIVITY</text>
+<text x="64" y="675" fill="#AAB2BE" font-family="Inter,Arial,sans-serif" font-size="15">luxa-1  •  CONSTELLATIONS v2.0.0  •  Cross-chain packet flow through IBC transfer</text>
+
+<path d="M320 300 L475 300" stroke="#DDB644" stroke-width="3" fill="none" marker-end="url(#arrow)" opacity=".9"/>
+<path d="M725 300 L880 300" stroke="#DDB644" stroke-width="3" fill="none" marker-end="url(#arrow)" opacity=".9"/>
+<path d="M600 370 L600 465" stroke="#DDB644" stroke-width="3" fill="none" marker-end="url(#arrow)" opacity=".9"/>
+<g>
+<rect x="70" y="230" width="250" height="140" rx="18" fill="#111720" stroke="#DDB644" stroke-width="2"/>
+<rect x="72" y="232" width="246" height="7" rx="3" fill="url(#gold)"/>
+<text x="195.0" y="278" fill="#F4C84A" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700">LUXA CHAIN</text>
+<text x="195.0" y="312" fill="#E5E9EF" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15">luxa-1 • transfer</text>
+</g>
+<g>
+<rect x="475" y="230" width="250" height="140" rx="18" fill="#111720" stroke="#DDB644" stroke-width="2"/>
+<rect x="477" y="232" width="246" height="7" rx="3" fill="url(#gold)"/>
+<text x="600.0" y="278" fill="#F4C84A" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700">IBC CLIENT</text>
+<text x="600.0" y="312" fill="#E5E9EF" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15">Light client • proofs</text>
+</g>
+<g>
+<rect x="880" y="230" width="250" height="140" rx="18" fill="#111720" stroke="#DDB644" stroke-width="2"/>
+<rect x="882" y="232" width="246" height="7" rx="3" fill="url(#gold)"/>
+<text x="1005.0" y="278" fill="#F4C84A" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700">COUNTERPARTY</text>
+<text x="1005.0" y="312" fill="#E5E9EF" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15">Remote chain</text>
+</g>
+<g>
+<rect x="475" y="465" width="250" height="120" rx="18" fill="#111720" stroke="#DDB644" stroke-width="2"/>
+<rect x="477" y="467" width="246" height="7" rx="3" fill="url(#gold)"/>
+<text x="600.0" y="513" fill="#F4C84A" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700">ICS-20 PACKET</text>
+<text x="600.0" y="547" fill="#E5E9EF" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15">Send • Receive • Ack</text>
+</g>
+</svg>
