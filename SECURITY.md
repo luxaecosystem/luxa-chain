@@ -56,4 +56,8 @@ To help us triage and reproduce the issue quickly, please include:
 
 - **Benjamin Hyo-keun Oh ([@benjioh5](https://github.com/benjioh5))** — Responsible disclosure of upstream dependency vulnerabilities (`CosmWasm`, `ibc-go`, and `CometBFT`) resolved in the **`v2.0.0` (Constellations)** mainnet upgrade.
 
+### Node & Infrastructure Security
+
+- **simohamed mohtaram ([@simohamedmohtaram-star](https://github.com/simohamedmohtaram-star))** — Validator node hardening, server infrastructure security, and operational resilience for **LUXA Network (`luxa-1`)**.
+
 Thank you for helping keep **LUXA Network** secure.
