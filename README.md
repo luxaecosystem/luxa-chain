@@ -1,24 +1,89 @@
-# LUXA Network — Constellations v2.0.0
+# 🪐 LUXA NETWORK
+## CONSTELLATIONS — v2.0.0
 
-This source package is a branded, documentation-enhanced preparation build for `luxa-1`.
+**Build. Connect. Grow.**
 
-- Chain ID: `luxa-1`
-- Upgrade plan name: `v2.0.0`
-- Codename: `Constellations`
-- Native base denomination: `uluxa`
-- Wallet identity: Spider Vault
+Welcome to the official technical documentation of **LUXA Network**, a sovereign Layer-1 blockchain built on the Cosmos SDK.
 
-## Terminal identity
-When the node is launched with `luxad start`, the CLI displays a compact LUXA Constellations banner using ANSI terminal colors. The original visual assets are included in `docs/assets/branding/` for documentation and release materials. The terminal banner is text-based so it works in standard SSH terminals without image-rendering utilities or extra runtime dependencies.
+**Constellations v2.0.0** represents an important evolution of the LUXA core infrastructure, bringing together CosmWasm smart contracts, IBC interoperability and the Cosmos ecosystem.
 
-## Start here
-- [Network overview](readme.md)
-- [Application architecture](docs/ARCHITECTURE.md)
-- [Validator upgrade guide](UPGRADE.md)
-- [Changelog](CHANGELOG.md)
-- [SVG technical diagrams](docs/assets/)
+---
 
-## Build and test
+## 🌌 Network Identity
+
+| Parameter | Value |
+|---|---|
+| Network | LUXA Mainnet |
+| Chain ID | `luxa-1` |
+| Release | `v2.0.0` |
+| Codename | `Constellations` |
+| Native denomination | `uluxa` |
+| Wallet | Spider Vault |
+| Smart contracts | CosmWasm v2 |
+| Consensus | CometBFT |
+
+## ⚙️ Core Technology Stack
+
+The v2.0.0 source package specifies the following core dependencies:
+
+| Component | Version |
+|---|---|
+| Cosmos SDK | `v0.50.15` |
+| CometBFT | `v0.38.27` |
+| wasmd | `v0.54.10` |
+| wasmvm/v2 | `v2.2.9` |
+| IBC-Go | `v8.8.0` |
+
+## 🛰️ Explore the Architecture
+
+Technical diagrams illustrate the main components and infrastructure of LUXA.
+
+### Network Architecture
+
+![LUXA Network Architecture](assets/luxa-architecture.svg)
+
+### CosmWasm Smart Contracts
+
+![LUXA CosmWasm Architecture](assets/luxa-cosmwasm.svg)
+
+### Inter-Blockchain Communication
+
+![LUXA IBC Architecture](assets/luxa-ibc.svg)
+
+### Upgrade Architecture
+
+![LUXA Upgrade Flow](assets/luxa-upgrade-flow.svg)
+
+### Validator Infrastructure
+
+![LUXA Validator Architecture](assets/luxa-validators.svg)
+
+---
+
+## 💻 Terminal Identity
+
+The LUXA Constellations release includes a branded terminal identity for the `luxad start` command.
+
+The text-based banner uses ANSI terminal colors and is designed to work in standard SSH environments without image-rendering utilities or additional runtime dependencies.
+
+Original visual branding assets are maintained in:
+
+`docs/assets/branding/`
+
+## 📚 Documentation Hub
+
+**Start exploring the LUXA technical documentation:**
+
+- [Network Overview](../README.md)
+- [Application Architecture](ARCHITECTURE.md)
+- [Validator Upgrade Guide](../UPGRADE.md)
+- [Release Changelog](../CHANGELOG.md)
+- [Technical SVG Assets](assets/)
+
+## 🛠️ Build and Development
+
+Requirements and dependency availability should be checked before building.
+
 ```bash
 go version
 go mod verify
@@ -26,7 +91,30 @@ go test ./...
 make install
 ```
 
-Run these checks in a controlled development environment first. This archive is not evidence of a successful mainnet migration and must not be deployed until the release commit, upgrade height, state migration plan and validator coordination have been approved.
+Run these commands in a controlled development environment before considering any production deployment.
 
-## Dependency versions in this archive
-The supplied `go.mod` pins Cosmos SDK `v0.50.15`, CometBFT `v0.38.27`, wasmd `v0.54.10`, wasmvm/v2 `v2.2.9`, and IBC-Go v8 `v8.8.0`. These versions differ from the SDK `v0.50.10` mentioned in earlier planning notes; use the actual manifest and deployed binary as the source of truth.
+## 🔐 Release and Mainnet Safety
+
+This documentation describes the source package and its intended architecture. It does not independently establish that a mainnet upgrade has been completed successfully.
+
+Before deployment, verify:
+
+- The approved release commit and binary checksums.
+- The governance-approved upgrade height.
+- The required state migrations.
+- Validator coordination and upgrade readiness.
+- Compatibility between the source code and deployed network binary.
+
+**Always use the actual repository manifest and approved release artifacts as the source of truth.**
+
+---
+
+## 🪐 The LUXA Ecosystem
+
+LUXA is built around an interconnected ecosystem of blockchain infrastructure, smart contracts, cross-chain connectivity and non-custodial wallet technology.
+
+**One Network. One Community. One Constellation.**
+
+**LUXA CORE DEVELOPMENT TEAM**
+
+*Build. Connect. Grow.*
