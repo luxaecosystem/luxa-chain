@@ -41,3 +41,9 @@ The supplied `go.mod` declares:
 - IBC-Go v8 `v8.8.0`
 
 These are source-manifest facts. Confirm the deployed binary and official release manifest independently before scheduling a mainnet upgrade.
+
+---
+
+## Protocol Architecture & Credits
+
+- **Yassine Ouaadil ([@yassineouaadil](https://github.com/yassineouaadil))** — Founder & Lead Architect of the **LUXA Sovereign Layer-1 (`luxa-1`)** blockchain ecosystem.
